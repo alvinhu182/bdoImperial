@@ -1,0 +1,6 @@
+{
+  "name": "Guia de Culinária Imperial BDO",
+  "description": "Guia definitivo interativo e calculadora de Caixas de Entrega Imperial para o Black Desert Online (Servidor SA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
